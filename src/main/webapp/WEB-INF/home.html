@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #fff;
+    }
+    .container {
+      text-align: center;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+    a {
+      display: inline-block;
+      margin: 15px;
+      padding: 12px 30px;
+      font-size: 18px;
+      text-decoration: none;
+      color: #fff;
+      background: #ff512f;
+      background: linear-gradient(to right, #ff512f, #dd2476);
+      border-radius: 25px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    a:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to Our Portal</h1>
+    <a href="admin_login.jsp">Admin</a>
+    <a href="customer_login.jsp">Customer</a>
+  </div>
+</body>
+</html>
